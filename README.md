@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Tavern in Heaven — Stories end. Worlds persist." width="100%"></p>
+<p align="center"><img src="assets/banner.webp" alt="Tavern in Heaven — Stories end. Worlds persist." width="100%"></p>
 
 <h1 align="center">Tavern in Heaven</h1>
 
