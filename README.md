@@ -1,12 +1,12 @@
-# TAVERN IN HEAVEN
+<p align="center"><img src="assets/banner.svg" alt="Tavern in Heaven — Stories end. Worlds persist." width="100%"></p>
 
-### Stories end. Worlds persist.
+<h1 align="center">Tavern in Heaven</h1>
 
-**English** · [简体中文](README.zh-CN.md)
+<p align="center"><strong>Stories end. Worlds persist.</strong><br>An AI-native interactive world platform, powered by Star Platinum Engine.</p>
 
-An AI-native interactive world platform, powered by Star Platinum Engine.
+<p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://klinamen.eu">Klinamen</a> · <a href="https://github.com/Irizatto/-tavern-in-heaven-skills">Creator Skills</a> · <a href="https://github.com/Irizatto/tavern-in-heaven/issues">Feedback</a></p>
 
-[Creator Skills](https://github.com/Irizatto/-tavern-in-heaven-skills) · [Klinamen](https://klinamen.eu)
+<p align="center"><sub>In development · Preparing for closed beta</sub></p>
 
 ---
 
@@ -54,17 +54,27 @@ Artificial intelligence gives the world a voice.
 
 The engine gives it continuity.
 
+<p align="center"><img src="assets/world-continuity.svg" alt="Conceptual relationship between player choice, narrative, memory and world state" width="100%"></p>
+
+<p align="center"><sub>World continuity concept, not an implementation diagram.</sub></p>
+
+---
+
 ## Features
 
-- **Persistent worlds** — World states and histories that extend beyond individual conversations.
-- **Long-term memory** — Past experiences, events, and relationships that inform future narratives.
-- **Emergent storytelling** — Open-ended experiences shaped by player decisions rather than predetermined paths.
-- **Dynamic characters** — Characters with distinct personalities, backgrounds, and relationships.
-- **Structured world states** — Persistent representations of time, resources, inventories, abilities, and more.
-- **Extensible game mechanics** — Scenario-specific systems for progression, combat, management, cultivation, and simulation.
-- **Dynamic worldbooks** — Context-sensitive access to world knowledge and lore.
-- **AI-assisted creation** — Build original worlds with compatible AI agents.
-- **Flexible model ecosystem** — Explore different narrative experiences across language models.
+| Capability | Experience |
+| :--- | :--- |
+| **Persistent worlds** | World states and histories that extend beyond individual conversations. |
+| **Long-term memory** | Past experiences, events, and relationships that inform future narratives. |
+| **Emergent storytelling** | Open-ended experiences shaped by player decisions rather than predetermined paths. |
+| **Dynamic characters** | Characters with distinct personalities, backgrounds, and relationships. |
+| **Structured world states** | Persistent representations of time, resources, inventories, abilities, and more. |
+| **Extensible game mechanics** | Scenario-specific systems for progression, combat, management, cultivation, and simulation. |
+| **Dynamic worldbooks** | Context-sensitive access to world knowledge and lore. |
+| **AI-assisted creation** | Build original worlds with compatible AI agents. |
+| **Flexible model ecosystem** | Explore different narrative experiences across language models. |
+
+---
 
 ## Many worlds. One heaven.
 
@@ -77,6 +87,8 @@ Each scenario can introduce its own rules, systems, characters, and possibilitie
 You can inhabit a world.
 
 Or you can create one.
+
+---
 
 ## Powered by Star Platinum Engine
 
@@ -97,6 +109,8 @@ Our official Creator Skills are intended to enable compatible AI agents to assis
 [Tavern in Heaven — Creator Skills](https://github.com/Irizatto/-tavern-in-heaven-skills)
 
 Every world begins with a possibility.
+
+---
 
 ## Development & Community
 

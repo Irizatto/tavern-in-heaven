@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Tavern in Heaven</title><desc id="desc">An editorial mist-blue banner with an abstract celestial portal.</desc>
+<rect width="1200" height="420" rx="4" fill="#101c29"/>
+<rect x="18" y="18" width="1164" height="384" rx="2" fill="none" stroke="#59778d" stroke-width="1"/>
+<path d="M42 66H1158M42 350H1158" stroke="#57748a" stroke-width="1"/>
+<g fill="#b3c9d9" font-family="monospace" font-size="12" letter-spacing="3">
+<text x="48" y="48">KLINAMEN / INTERACTIVE WORLDS</text><text x="1152" y="48" text-anchor="end">TAVERN IN HEAVEN</text>
+<text x="48" y="380">MEMORY / NARRATIVE / SIMULATION</text><text x="1152" y="380" text-anchor="end">THE FUTURE IS UNWRITTEN.</text>
+</g>
+<g transform="translate(895 207)">
+<circle r="137" fill="#263c4f" stroke="#69869b" stroke-width="1"/>
+<circle r="108" fill="#9ebdd0"/>
+<circle r="83" fill="#132332"/>
+<path d="M0 -108 A108 108 0 0 1 0 108 L0 83 A83 83 0 0 0 0 -83Z" fill="#d5e5eb"/>
+<path d="M-65 86 L0 -119 L65 86 L0 48Z" fill="#b9d0de"/>
+<path d="M0 -119L0 48L65 86Z" fill="#7597b0"/>
+<path d="M-65 86L0 48L0 115Z" fill="#e1edf1"/>
+<path d="M0 115L0 48L65 86Z" fill="#52748e"/>
+<path d="M-154 0H-138M138 0H154M0 -154V-138M0 138V154" stroke="#b4cbdc" stroke-width="1.5"/>
+<circle cx="-108" cy="0" r="3" fill="#e1edf1"/><circle cx="108" cy="0" r="3" fill="#e1edf1"/>
+</g>
+<g fill="#e2edf2" font-family="Georgia,'Times New Roman',serif">
+<text x="64" y="166" font-size="72" letter-spacing="-2">TAVERN IN</text>
+<text x="60" y="262" font-size="112" letter-spacing="-3">HEAVEN</text>
+</g>
+<path d="M64 289H616" stroke="#6c8ba1"/>
+<text x="64" y="320" fill="#b8cedd" font-size="20" font-family="Arial,sans-serif" letter-spacing="1.2">Stories end. Worlds persist.</text>
+</svg>

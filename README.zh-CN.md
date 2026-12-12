@@ -1,13 +1,12 @@
-# 天堂制造
-### TAVERN IN HEAVEN
+<p align="center"><img src="assets/banner.svg" alt="Tavern in Heaven — 天堂制造" width="100%"></p>
 
-**故事会结束。世界不会。**
+<h1 align="center">天堂制造</h1>
 
-*Stories end. Worlds persist.*
+<p align="center"><strong>故事会结束。世界不会。</strong><br>由 Star Platinum Engine 驱动的 AI 原生交互世界平台。</p>
 
-[English](README.md) · **简体中文**
+<p align="center"><a href="README.md">English</a> · <strong>简体中文</strong> · <a href="https://klinamen.eu">Klinamen</a> · <a href="https://github.com/Irizatto/-tavern-in-heaven-skills">创作 Skills</a> · <a href="https://github.com/Irizatto/tavern-in-heaven/issues">问题反馈</a></p>
 
-[剧本创作 Skills](https://github.com/Irizatto/-tavern-in-heaven-skills) · [Klinamen](https://klinamen.eu)
+<p align="center"><sub>开发中 · 即将开启封闭内测</sub></p>
 
 ---
 
@@ -63,17 +62,27 @@
 
 它们应当在世界中留下真实的痕迹。
 
+<p align="center"><img src="assets/world-continuity.svg" alt="玩家选择、叙事、记忆与世界状态的概念关系图" width="100%"></p>
+
+<p align="center"><sub>持久化世界的概念示意，非底层架构图。</sub></p>
+
+---
+
 ## 核心特性
 
-- **持久化世界** — 让世界状态与历史经历跨越单次对话持续存在。
-- **长程记忆** — 让过去的人物、事件、关系与承诺能够参与未来的叙事。
-- **自然叙事** — 减少固定选项与预设剧情对玩家自由的限制。
-- **动态人物** — 具有独立性格、背景、社会关系与叙事可能性的角色。
-- **世界状态系统** — 将人物、物品、资源、时间与其他游戏状态纳入统一的世界体系。
-- **可扩展游戏机制** — 支持不同剧本所需要的成长、战斗、经营、修炼等玩法。
-- **动态世界书** — 让世界知识与设定根据当前情境参与叙事。
-- **开放剧本创作** — 使用自然语言与 AI Agent 构建属于自己的世界。
-- **灵活的模型生态** — 探索不同语言模型所带来的叙事体验。
+| 能力 | 体验 |
+| :--- | :--- |
+| **持久化世界** | 让世界状态与历史经历跨越单次对话持续存在。 |
+| **长程记忆** | 让过去的人物、事件、关系与承诺能够参与未来的叙事。 |
+| **自然叙事** | 减少固定选项与预设剧情对玩家自由的限制。 |
+| **动态人物** | 具有独立性格、背景、社会关系与叙事可能性的角色。 |
+| **世界状态系统** | 将人物、物品、资源、时间与其他游戏状态纳入统一的世界体系。 |
+| **可扩展游戏机制** | 支持不同剧本所需要的成长、战斗、经营、修炼等玩法。 |
+| **动态世界书** | 让世界知识与设定根据当前情境参与叙事。 |
+| **开放剧本创作** | 使用自然语言与 AI Agent 构建属于自己的世界。 |
+| **灵活的模型生态** | 探索不同语言模型所带来的叙事体验。 |
+
+---
 
 ## 无数世界，一座天堂
 
@@ -86,6 +95,8 @@
 不同的世界可以拥有截然不同的规则、人物、社会结构与体验。
 
 你既可以成为世界的参与者，也可以成为世界的创造者。
+
+---
 
 ## Star Platinum Engine
 
@@ -112,6 +123,8 @@ SPE 是 Klinamen 研发的 AI 原生持久化世界引擎，致力于将生成�
 无需从学习复杂的引擎源码开始。
 
 从一个想法开始。
+
+---
 
 ## 开发与社区
 
